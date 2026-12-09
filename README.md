@@ -1,23 +1,13 @@
-<div align="center">
-  
 # HandleVault · `growthDial`
+
+![HandleVault growthDial interface and checkpoints preview](./assets/growthdial.svg)
+
 
 [![Open Live View on GitHub Pages](https://img.shields.io/badge/Open_Live_View-GitHub_Pages-4338ca?style=for-the-badge&logo=github)](https://handlevault-official.github.io/growthDial/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-1d4ed8?style=for-the-badge)](LICENSE)
 [![Support on Ko-fi](https://img.shields.io/badge/Support-Ko--fi-b45309?style=for-the-badge&logo=ko-fi)](https://ko-fi.com/handlevaultofficial)
 
 > Double-wheel pacing and workflow dial for **Sales, Marketing & Digital Growth** — plan and pace campaign briefs & assets, launch/outreach runs, mid-cycle metrics checks, and post-campaign wrap/reviews from a single local-first interface.
-
-<br />
-
-<a href="https://handlevault-official.github.io/growthdial/">
-  <img src="assets/growthdial.svg" alt="HandleVault growthdial double-wheel pacing interface preview" width="100%" />
-</a>
-
-</div>
-
----
-
 
 ## 🌐 Open Live View
 
@@ -47,7 +37,7 @@
 
 ## Interface & Checkpoint Preview
 
-![HandleVault growthDial interface and checkpoints preview](assets/dial-preview.svg)
+![HandleVault growthDial interface and checkpoints preview](./assets/dial-preview.svg)
 
 ### How the Double-Wheel Dial Works
 
