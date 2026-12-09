@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="HandleVault growthdial hero banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f7ff" />
+      <stop offset="60%" stop-color="#eef2ff" />
+      <stop offset="100%" stop-color="#e0e7ff" />
+    </linearGradient>
+    <radialGradient id="wheelBg" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#eef2ff" />
+    </radialGradient>
+    <radialGradient id="innerBg" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e0e7ff" />
+    </radialGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="420" rx="24" fill="url(#bgGrad)" />
+  <rect x="1.5" y="1.5" width="1197" height="417" rx="22.5" fill="none" stroke="#c7d2fe" stroke-width="2" />
+
+  <!-- Subtle background grid accents -->
+  <circle cx="950" cy="210" r="185" fill="none" stroke="#c7d2fe" stroke-width="1" stroke-dasharray="6 6" opacity="0.7" />
+  <circle cx="950" cy="210" r="215" fill="none" stroke="#c7d2fe" stroke-width="1" opacity="0.4" />
+
+  <!-- Left Content -->
+  <g transform="translate(64, 58)">
+    <!-- Brand Badge -->
+    <rect x="0" y="0" width="52" height="52" rx="16" fill="#e0e7ff" stroke="#c7d2fe" stroke-width="2" />
+    <path d="M14 34 L22 25 L28 29 L38 17" fill="none" stroke="#4338ca" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M32 17 H38 V23" fill="none" stroke="#4338ca" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Tag -->
+    <rect x="68" y="8" width="186" height="28" rx="14" fill="#e0e7ff" stroke="#c7d2fe" stroke-width="1.5" />
+    <text x="161" y="26" fill="#4338ca" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="800" text-anchor="middle" letter-spacing="0.8">HANDLEVAULT · GROWTH</text>
+
+    <!-- Title -->
+    <text x="0" y="112" fill="#1e1b4b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.5">growthdial</text>
+
+    <!-- Subtitle -->
+    <text x="0" y="150" fill="#4b5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="600">Double-wheel pacing &amp; workflow dial for</text>
+    <text x="0" y="176" fill="#1e1b4b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="700">Sales, Marketing &amp; Digital Growth</text>
+
+    <!-- 4 Mode Pills -->
+    <g transform="translate(0, 206)">
+      <rect x="0" y="0" width="142" height="34" rx="17" fill="#4338ca" />
+      <text x="71" y="21" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">01 Brief &amp; Assets</text>
+
+      <rect x="152" y="0" width="166" height="34" rx="17" fill="#ffffff" stroke="#c7d2fe" stroke-width="1.5" />
+      <text x="235" y="21" fill="#1e1b4b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">02 Launch &amp; Outreach</text>
+
+      <rect x="0" y="44" width="162" height="34" rx="17" fill="#ffffff" stroke="#c7d2fe" stroke-width="1.5" />
+      <text x="81" y="65" fill="#1e1b4b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">03 Mid-Cycle Metrics</text>
+
+      <rect x="172" y="44" width="146" height="34" rx="17" fill="#ffffff" stroke="#c7d2fe" stroke-width="1.5" />
+      <text x="245" y="65" fill="#1e1b4b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">04 Wrap &amp; Review</text>
+    </g>
+
+    <!-- Palette dots -->
+    <g transform="translate(0, 306)">
+      <text x="0" y="14" fill="#4b5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700">Local-first · 4 Surface Tones:</text>
+      <circle cx="202" cy="10" r="8" fill="#f5f7ff" stroke="#4338ca" stroke-width="2.5" />
+      <circle cx="226" cy="10" r="8" fill="#f4f6f9" stroke="#0f766e" stroke-width="2" />
+      <circle cx="250" cy="10" r="8" fill="#f1f5f9" stroke="#1d4ed8" stroke-width="2" />
+      <circle cx="274" cy="10" r="8" fill="#fafaf9" stroke="#b45309" stroke-width="2" />
+    </g>
+  </g>
+
+  <!-- Right Double-Wheel Dial Graphic -->
+  <g transform="translate(950, 210)">
+    <!-- Outer Disc -->
+    <circle cx="0" cy="0" r="158" fill="url(#wheelBg)" stroke="#c7d2fe" stroke-width="3" />
+    <circle cx="0" cy="0" r="136" fill="none" stroke="#c7d2fe" stroke-width="1.5" stroke-dasharray="4 4" />
+
+    <!-- Outer Major Ticks & Labels -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="800" fill="#1e1b4b" text-anchor="middle">
+      <!-- 0 deg (top) -->
+      <line x1="0" y1="-153" x2="0" y2="-139" stroke="#4338ca" stroke-width="3" stroke-linecap="round" />
+      <text x="0" y="-120">BRIEF</text>
+      <!-- 60 deg -->
+      <line x1="132.5" y1="-76.5" x2="120.4" y2="-69.5" stroke="#4338ca" stroke-width="3" stroke-linecap="round" />
+      <text x="104" y="-58" transform="rotate(60 104 -58)">COPY</text>
+      <!-- 120 deg -->
+      <line x1="132.5" y1="76.5" x2="120.4" y2="69.5" stroke="#4338ca" stroke-width="3" stroke-linecap="round" />
+      <text x="104" y="62" transform="rotate(120 104 62)">CREATIVE</text>
+      <!-- 180 deg -->
+      <line x1="0" y1="153" x2="0" y2="139" stroke="#4338ca" stroke-width="3" stroke-linecap="round" />
+      <text x="0" y="124">ASSETS-OK</text>
+      <!-- 240 deg -->
+      <line x1="-132.5" y1="76.5" x2="-120.4" y2="69.5" stroke="#4338ca" stroke-width="3" stroke-linecap="round" />
+      <text x="-104" y="62" transform="rotate(-120 -104 62)">LAUNCH</text>
+      <!-- 300 deg -->
+      <line x1="-132.5" y1="-76.5" x2="-120.4" y2="-69.5" stroke="#4338ca" stroke-width="3" stroke-linecap="round" />
+      <text x="-104" y="-58" transform="rotate(-60 -104 -58)">REVIEW</text>
+    </g>
+
+    <!-- Minor Ticks -->
+    <g stroke="#a5b4fc" stroke-width="1.5" stroke-linecap="round">
+      <line x1="39.6" y1="-147.8" x2="36.5" y2="-136.2" />
+      <line x1="76.5" y1="-132.5" x2="70.5" y2="-122.1" />
+      <line x1="108.2" y1="-108.2" x2="99.7" y2="-99.7" />
+      <line x1="147.8" y1="-39.6" x2="136.2" y2="-36.5" />
+      <line x1="153" y1="0" x2="141" y2="0" />
+      <line x1="147.8" y1="39.6" x2="136.2" y2="36.5" />
+      <line x1="108.2" y1="108.2" x2="99.7" y2="99.7" />
+      <line x1="76.5" y1="132.5" x2="70.5" y2="122.1" />
+      <line x1="39.6" y1="147.8" x2="36.5" y2="136.2" />
+      <line x1="-39.6" y1="147.8" x2="-36.5" y2="136.2" />
+      <line x1="-76.5" y1="132.5" x2="-70.5" y2="122.1" />
+      <line x1="-108.2" y1="108.2" x2="-99.7" y2="99.7" />
+      <line x1="-147.8" y1="39.6" x2="-136.2" y2="36.5" />
+      <line x1="-153" y1="0" x2="-141" y2="0" />
+      <line x1="-147.8" y1="-39.6" x2="-136.2" y2="-36.5" />
+      <line x1="-108.2" y1="-108.2" x2="-99.7" y2="-99.7" />
+      <line x1="-76.5" y1="-132.5" x2="-70.5" y2="-122.1" />
+      <line x1="-39.6" y1="-147.8" x2="-36.5" y2="-136.2" />
+    </g>
+
+    <!-- Inner Ring -->
+    <circle cx="0" cy="0" r="102" fill="url(#innerBg)" stroke="#c7d2fe" stroke-width="2" />
+    <circle cx="0" cy="0" r="90" fill="none" stroke="#4338ca" stroke-width="1.2" stroke-dasharray="2 5" opacity="0.5" />
+
+    <!-- Inner Checkpoint Dates -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" text-anchor="middle">
+      <text x="-60" y="-36" fill="#4b5563" font-size="7" font-weight="800">BRIEF</text>
+      <text x="-60" y="-24" fill="#4338ca" font-size="9" font-weight="800">Dec 10</text>
+
+      <text x="-24" y="-65" fill="#4b5563" font-size="7" font-weight="800">DRAFT</text>
+      <text x="-24" y="-53" fill="#4338ca" font-size="9" font-weight="800">Dec 13</text>
+
+      <text x="24" y="-65" fill="#4b5563" font-size="7" font-weight="800">ASSETS</text>
+      <text x="24" y="-53" fill="#4338ca" font-size="9" font-weight="800">Dec 16</text>
+
+      <text x="60" y="-36" fill="#4b5563" font-size="7" font-weight="800">RUN-IN</text>
+      <text x="60" y="-24" fill="#4338ca" font-size="9" font-weight="800">Dec 18</text>
+    </g>
+
+    <!-- Pointer -->
+    <path d="M0 -142 L-11 -163 C-12 -166 -10 -169 -7 -169 H7 C10 -169 12 -166 11 -163 Z" fill="#4338ca" stroke="#ffffff" stroke-width="2.2" />
+    <circle cx="0" cy="-162" r="2.5" fill="#ffffff" />
+
+    <!-- Center Hub -->
+    <circle cx="0" cy="0" r="46" fill="#ffffff" stroke="#4338ca" stroke-width="3" />
+    <text x="0" y="-12" fill="#4338ca" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="800" text-anchor="middle">ANCHOR</text>
+    <text x="0" y="6" fill="#1e1b4b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800" text-anchor="middle">Dec 16</text>
+    <text x="0" y="21" fill="#4b5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">2026-12-16</text>
+    <text x="0" y="34" fill="#4338ca" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="8.5" font-weight="800" text-anchor="middle">TAP +1</text>
+  </g>
+</svg>
