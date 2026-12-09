@@ -1,7 +1,6 @@
 # HandleVault · `growthDial`
 
-![HandleVault growthDial interface and checkpoints preview](./assets/growthdial.svg)
-
+![HandleVault growthDial Hero Banner](assets/growthdial.svg)
 
 [![Open Live View on GitHub Pages](https://img.shields.io/badge/Open_Live_View-GitHub_Pages-4338ca?style=for-the-badge&logo=github)](https://handlevault-official.github.io/growthDial/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-1d4ed8?style=for-the-badge)](LICENSE)
@@ -37,7 +36,7 @@
 
 ## Interface & Checkpoint Preview
 
-![HandleVault growthDial interface and checkpoints preview](./assets/dial-preview.svg)
+![HandleVault growthDial interface and checkpoints preview](assets/dial-preview.svg)
 
 ### How the Double-Wheel Dial Works
 
@@ -50,7 +49,7 @@
 
 ## Workflow Modes & Surface Themes
 
-![Four growth pacing modes and surface themes](./assets/workflow-modes.svg)
+![Four growth pacing modes and surface themes](assets/workflow-modes.svg)
 
 | Mode | Profiles | Default Anchor | Computed Checkpoints |
 | :--- | :--- | :--- | :--- |
