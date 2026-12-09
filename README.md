@@ -10,7 +10,7 @@
 
 <br />
 
-<a href="https://handlevault-official.github.io/growthDial/">
+<a href="https://handlevault-official.github.io/growthdial/">
   <img src="assets/growthdial.svg" alt="HandleVault growthdial double-wheel pacing interface preview" width="100%" />
 </a>
 
