@@ -50,7 +50,7 @@
 
 ## Workflow Modes & Surface Themes
 
-![Four growth pacing modes and surface themes](.assets/workflow-modes.svg)
+![Four growth pacing modes and surface themes](./assets/workflow-modes.svg)
 
 | Mode | Profiles | Default Anchor | Computed Checkpoints |
 | :--- | :--- | :--- | :--- |
